@@ -66,8 +66,8 @@ export class SysColumnSignalGain extends SysColumnSystemOutputAuto{
 
 export class SysColumnNoisePowerIn extends SysColumnSystemOutputAuto{
 	static title = 'Noise Power In';
-	static unit = ColumnUnitNoiseDensity;
-	static unit_default = "dBm/Hz";
+	static unit = ColumnUnitPower;
+	static unit_default = "dBm";
 	static key = 'noise_power_in';
 	static uindex = 203;
 	static description = "Noise power at the input of a block.";

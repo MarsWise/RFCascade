@@ -117,7 +117,7 @@ export class SysBlockABC{
 	 * Calculate and return the coherent noise power contribution of device.
 	 *
 	 * @param {SysCalculationNode} node
-	 * @returns {Number} Noise power contribution in W/Hz
+	 * @returns {Number} Noise power contribution in W
 	 * */
 	coherent_noise_power_contribution(node){
 		const t = this.get_parameter('noise_temperature');

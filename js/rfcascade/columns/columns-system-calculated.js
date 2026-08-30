@@ -80,8 +80,8 @@ export class SysColumnSignalPowerOutIdeal extends SysColumnSystemOutput{
 
 export class SysColumnNoisePowerOut extends SysColumnSystemOutput{
 	static title = 'Noise Power Out';
-	static unit = ColumnUnitNoiseDensity;
-	static unit_default = 'dBm/Hz';
+	static unit = ColumnUnitPower;
+	static unit_default = 'dBm';
 	static key = 'noise_power_out';
 	static uindex = 102;
 	static description = "Noise power at the output of a block or system.";
